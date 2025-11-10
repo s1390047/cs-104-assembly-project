@@ -4,7 +4,7 @@
 .p2align 2			// Please keep this
 .globl	_main			// Please keep this
 _main:				// Start of main function
-	_main:
+	
 // Check argument count
 mov x9, x0 // x0 = argc
 cmp x9, #2
